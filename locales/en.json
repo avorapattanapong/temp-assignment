@@ -1,0 +1,57 @@
+{
+  "app": {
+    "productsLoading": "Loading products…",
+    "productsEmpty": "No products to display.",
+    "viewContent": "View Content",
+    "searchPlaceholder": "Search",
+    "admin": {
+      "enterAdminMode": "Enter Admin Mode",
+      "exitAdminMode": "Exit Admin Mode"
+    },
+    "search": {
+      "placeholder": "Search products",
+      "selectFieldPlaceholder": "Filter by…",
+      "byName": "Name",
+      "byId": "ID",
+      "byTagLine": "Tag Line"
+    }
+  },
+  "header": {
+    "logoAlt": "Company Logo",
+    "userAvatarInitial": "U"
+  },
+  "products": {
+    "layout": {
+      "list": "List View",
+      "grid": "Grid View"
+    },
+    "inventoryStatus": {
+      "INSTOCK": "In Stock",
+      "LOWSTOCK": "Low Stock",
+      "OUTOFSTOCK": "Out of Stock"
+    },
+    "actions": {
+      "edit": "Edit Product",
+      "view": "View Product",
+      "favorite": "Add to Favorites",
+      "buyNow": "Buy Now",
+      "addToCart": "Add to Cart"
+    },
+    "editor": {
+      "title": "Edit: {name}",
+      "emptyStateTitle": "No Product Selected",
+      "emptyStateDescription": "Choose a product to start editing.",
+      "fields": {
+        "name": "Name",
+        "tagline": "Tag Line",
+        "shortDescription": "Short Description",
+        "longDescription": "Long Description",
+        "logoLocation": "Logo URL",
+        "productUrl": "Product URL",
+        "orderUrl": "Order URL"
+      },
+      "save": "Save Changes",
+      "cancel": "Cancel"
+    }
+  }
+}
